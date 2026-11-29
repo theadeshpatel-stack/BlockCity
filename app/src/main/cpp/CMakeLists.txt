@@ -1,0 +1,6 @@
+cmake_minimum_required(VERSION 3.18)
+project(blockcity)
+add_library(blockcity SHARED game.cpp)
+find_library(GLES GLESv2)
+find_library(LOG log)
+target_link_libraries(blockcity ${GLES} ${LOG})
